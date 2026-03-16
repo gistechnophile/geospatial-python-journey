@@ -1,0 +1,14 @@
+# Ignore data files (too large, private)
+data/
+*.tif
+*.shp
+*.zip
+*.gdb/
+
+# Ignore outputs (generate them instead)
+output/
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
